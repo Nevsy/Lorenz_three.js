@@ -1,0 +1,16 @@
+{
+  "name": "earth_3",
+  "version": "1.0.0",
+  "description": "earth satelite stuff",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.179.1",
+    "vite": "^7.1.3"
+  }
+}
